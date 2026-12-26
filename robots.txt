@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://tivanocuttingboard.onrender.com/sitemap.xml
+Sitemap: https://tivanacuttinggboard.onrender.com/sitemap.xml
